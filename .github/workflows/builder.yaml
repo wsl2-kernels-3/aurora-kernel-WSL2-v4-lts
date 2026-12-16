@@ -16,8 +16,8 @@ jobs:
 
     env:
       KERNEL_REPO: https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git
-      KERNEL_TAG: v7.3
-      KERNEL_BRANCH: aurora-v4-7.3.0
+      KERNEL_TAG: v6.18.68
+      KERNEL_BRANCH: aurora-v4-6.18.68-lts
       KERNEL_DIR: kernel-source
       CONFIG_FILE: configs/config-wsl.MAIN
 
@@ -87,7 +87,7 @@ jobs:
       - name: Upload Kernel Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: custom-wsl2-kernel-aurora-v4-7.3.0
+          name: custom-wsl2-kernel-aurora-v4-6.18.68-lts
           path: dist/
           if-no-files-found: error
           retention-days: 30
