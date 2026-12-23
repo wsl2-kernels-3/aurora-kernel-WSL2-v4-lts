@@ -12,7 +12,7 @@ An **unofficial** [XanMod](https://gitlab.com/xanmod/linux) kernel port for **Wi
 - **Automated builds** via GitHub Actions (always up-to-date)
 - **Multiple CPU-optimized variants** (x64v2, x64v3, Skylake, Zen3)
 - **Aurora Silicon Kernel Of Arch Linux ARM Aurora Remix Port**
-- **Linux 7.3 Base**
+- **Linux LTS Base**
 
 ## Usage
 
